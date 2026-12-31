@@ -53,7 +53,7 @@ I'm an analytics professional with an MSc in Business Analytics (University of E
 ### 📫 Let's connect
 
 - 📧 parthbadiger24@gmail.com
-- 💼 [LinkedIn](https://www.linkedin.com/in/parth-badiger/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/parth-badiger-322535250/)
 - 🌐 [Portfolio](https://parthbadiger.bold.pro)
 
 <sub>⭐ If a project resonates, a star helps others find it. Thanks for reading!</sub>
