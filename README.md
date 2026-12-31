@@ -6,8 +6,8 @@
 
 <p align="center">
   <a href="mailto:parthbadiger24@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/parth-badiger/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white"></a>
-  <a href="https://parthbadiger.bold.pro"><img src="https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/parth-badiger-322535250/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white"></a>
+  <a href="http://parthbadiger-portfolio.lovable.app/"><img src="https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=white"></a>
   <img src="https://img.shields.io/badge/Location-India-blue">
   <img src="https://img.shields.io/badge/Open%20to-Full--time%20roles-brightgreen">
 </p>
